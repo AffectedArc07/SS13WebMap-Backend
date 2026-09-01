@@ -310,6 +310,7 @@ codebases = [
         Map("DeltaStation", "deltastation", "_maps/map_files/stations/deltastation.dmm", [1]),
         Map("MetaStation", "metastation", "_maps/map_files/stations/metastation.dmm", [1]),
         Map("EmeraldStation", "emeraldstation", "_maps/map_files/stations/emeraldstation.dmm", [1]),
+        Map("OmegaStation", "omegastation", "_maps/map_files/stations/omegastation.dmm", [1]),
     ]),
 
     Codebase("RuSCP", "ruscp", "https://api.github.com/repos/vacken12/Foundation-19byond516/git/trees", "main", "Foundation-19byond516", False, "maps", [
