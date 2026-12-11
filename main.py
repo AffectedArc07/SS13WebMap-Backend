@@ -67,6 +67,11 @@ codebases = [
         Map("Austation", "austation", "_maps/map_files/Austation/Austation.dmm", [1]),
     ], "--disable smart-cables"),
 
+    Codebase("Azure Peak", "azurepeak", "https://api.github.com/repos/Azure-Peak/Azure-Peak/git/trees", "main", "Azure-Peak", False, "_maps", [
+        Map("Dun World", "dunworld", "_maps/map_files/dun_world/dun_world.dmm", [1, 2, 3, 4]),
+        Map("Pilgrim", "pilgrim", "_maps/map_files/jagged_jaw/jagged_jaw.dmm", [1, 2, 3, 4]),
+    ]),
+
     Codebase("BandaStation", "bandastation", "https://api.github.com/repos/ss220club/BandaStation/git/trees", "master", "BandaStation", True, "_maps", [
         Map("Cyberiad", "cyberiad", "_maps/map_files/Cyberiad/Cyberiad.dmm", [1, 2]),
     ]),
