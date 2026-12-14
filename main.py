@@ -299,6 +299,7 @@ codebases = [
         Map("Snake Lower", "snake", "_maps/map_files/Snake/snake_lower.dmm", [1]),
         Map("Serendipity Upper", "serendipity", "_maps/map_files/Serendipity/Serendipity1.dmm", [1]),
         Map("Serendipity Lower", "serendipity", "_maps/map_files/Serendipity/Serendipity2.dmm", [1]),
+        Map("Von Neumann", "vonneumann", "_maps/map_files/vonneumann/vnmk3.dmm", [1]),
     ], "--disable smart-cables,icon-smoothing"),
 
     Codebase("Monkestation", "monkestation", "https://api.github.com/repos/Monkestation/Monkestation2.0/git/trees", "master", "Monkestation", False, "_maps", [
